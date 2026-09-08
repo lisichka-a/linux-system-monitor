@@ -1,0 +1,84 @@
+Mar  1 08:02:11 web-app-01 sshd[1041]: Server listening on 0.0.0.0 port 22.
+Mar  1 08:02:11 web-app-01 sshd[1041]: Server listening on :: port 22.
+Mar  1 08:02:14 web-app-01 systemd-logind[988]: New seat seat0.
+Mar  1 08:15:22 web-app-01 sshd[1102]: Accepted publickey for ubuntu from 203.0.113.10 port 54210 ssh2: RSA SHA256:FakeKeyAbCdEfGhIjKlMnOpQrStUvWxYz1234567890AB
+Mar  1 08:15:22 web-app-01 sshd[1102]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Mar  1 08:15:22 web-app-01 systemd-logind[988]: New session 1 of user ubuntu.
+Mar  1 08:16:05 web-app-01 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/apt-get update
+Mar  1 08:16:05 web-app-01 sudo: pam_unix(sudo:session): session opened for user root by ubuntu(uid=0)
+Mar  1 08:16:07 web-app-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  1 08:20:41 web-app-01 sshd[1102]: pam_unix(sshd:session): session closed for user ubuntu
+Mar  1 08:20:41 web-app-01 systemd-logind[988]: Removed session 1.
+Mar  1 09:17:01 web-app-01 CRON[1150]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 09:17:01 web-app-01 CRON[1150]: pam_unix(cron:session): session closed for user root
+Mar  1 10:33:02 web-app-01 sshd[1188]: Invalid user admin from 198.51.100.23
+Mar  1 10:33:02 web-app-01 sshd[1188]: input_userauth_request: invalid user admin [preauth]
+Mar  1 10:33:02 web-app-01 sshd[1188]: pam_unix(sshd:auth): check pass; user unknown
+Mar  1 10:33:02 web-app-01 sshd[1188]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23
+Mar  1 10:33:04 web-app-01 sshd[1188]: Failed password for invalid user admin from 198.51.100.23 port 41022 ssh2
+Mar  1 10:33:06 web-app-01 sshd[1188]: Failed password for invalid user admin from 198.51.100.23 port 41022 ssh2
+Mar  1 10:33:08 web-app-01 sshd[1188]: Failed password for invalid user admin from 198.51.100.23 port 41022 ssh2
+Mar  1 10:33:09 web-app-01 sshd[1188]: error: maximum authentication attempts exceeded for invalid user admin from 198.51.100.23 port 41022 ssh2 [preauth]
+Mar  1 10:33:09 web-app-01 sshd[1188]: Disconnecting: Too many authentication failures [preauth]
+Mar  1 10:34:15 web-app-01 sshd[1190]: Invalid user test from 198.51.100.23
+Mar  1 10:34:15 web-app-01 sshd[1190]: input_userauth_request: invalid user test [preauth]
+Mar  1 10:34:17 web-app-01 sshd[1190]: Failed password for invalid user test from 198.51.100.23 port 41055 ssh2
+Mar  1 10:34:19 web-app-01 sshd[1190]: Failed password for invalid user test from 198.51.100.23 port 41055 ssh2
+Mar  1 10:34:21 web-app-01 sshd[1190]: Failed password for invalid user test from 198.51.100.23 port 41055 ssh2
+Mar  1 10:34:22 web-app-01 sshd[1190]: error: maximum authentication attempts exceeded for invalid user test from 198.51.100.23 port 41055 ssh2 [preauth]
+Mar  1 10:34:22 web-app-01 sshd[1190]: Disconnecting: Too many authentication failures [preauth]
+Mar  1 11:17:01 web-app-01 CRON[1201]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 11:17:01 web-app-01 CRON[1201]: pam_unix(cron:session): session closed for user root
+Mar  1 12:41:33 web-app-01 sshd[1233]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.77  user=root
+Mar  1 12:41:35 web-app-01 sshd[1233]: Failed password for root from 192.0.2.77 port 22187 ssh2
+Mar  1 12:41:38 web-app-01 sshd[1233]: Failed password for root from 192.0.2.77 port 22187 ssh2
+Mar  1 12:41:41 web-app-01 sshd[1233]: Failed password for root from 192.0.2.77 port 22187 ssh2
+Mar  1 12:41:44 web-app-01 sshd[1233]: Failed password for root from 192.0.2.77 port 22187 ssh2
+Mar  1 12:41:47 web-app-01 sshd[1233]: Failed password for root from 192.0.2.77 port 22187 ssh2
+Mar  1 12:41:50 web-app-01 sshd[1233]: Failed password for root from 192.0.2.77 port 22187 ssh2
+Mar  1 12:41:50 web-app-01 sshd[1233]: error: maximum authentication attempts exceeded for root from 192.0.2.77 port 22187 ssh2 [preauth]
+Mar  1 12:41:50 web-app-01 sshd[1233]: Disconnecting: Too many authentication failures [preauth]
+Mar  1 13:17:01 web-app-01 CRON[1250]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 13:17:01 web-app-01 CRON[1250]: pam_unix(cron:session): session closed for user root
+Mar  1 14:05:12 web-app-01 sshd[1280]: Invalid user pi from 198.51.100.23
+Mar  1 14:05:12 web-app-01 sshd[1280]: input_userauth_request: invalid user pi [preauth]
+Mar  1 14:05:14 web-app-01 sshd[1280]: Failed password for invalid user pi from 198.51.100.23 port 41210 ssh2
+Mar  1 14:05:16 web-app-01 sshd[1280]: Failed password for invalid user pi from 198.51.100.23 port 41210 ssh2
+Mar  1 14:05:18 web-app-01 sshd[1280]: Failed password for invalid user pi from 198.51.100.23 port 41210 ssh2
+Mar  1 14:05:19 web-app-01 sshd[1280]: error: maximum authentication attempts exceeded for invalid user pi from 198.51.100.23 port 41210 ssh2 [preauth]
+Mar  1 14:05:19 web-app-01 sshd[1280]: Disconnecting: Too many authentication failures [preauth]
+Mar  1 15:17:01 web-app-01 CRON[1305]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 15:17:01 web-app-01 CRON[1305]: pam_unix(cron:session): session closed for user root
+Mar  1 16:22:40 web-app-01 sshd[1330]: Accepted publickey for ubuntu from 203.0.113.10 port 55391 ssh2: RSA SHA256:FakeKeyAbCdEfGhIjKlMnOpQrStUvWxYz1234567890AB
+Mar  1 16:22:40 web-app-01 sshd[1330]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Mar  1 16:22:40 web-app-01 systemd-logind[988]: New session 2 of user ubuntu.
+Mar  1 16:25:11 web-app-01 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/vim /etc/hosts
+Mar  1 16:25:11 web-app-01 sudo: pam_unix(sudo:session): session opened for user root by ubuntu(uid=0)
+Mar  1 16:25:44 web-app-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  1 16:40:02 web-app-01 sshd[1330]: pam_unix(sshd:session): session closed for user ubuntu
+Mar  1 16:40:02 web-app-01 systemd-logind[988]: Removed session 2.
+Mar  1 17:17:01 web-app-01 CRON[1360]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 17:17:01 web-app-01 CRON[1360]: pam_unix(cron:session): session closed for user root
+Mar  1 18:02:09 web-app-01 sshd[1391]: Accepted password for elastic_user_2 from 198.51.100.23 port 42007 ssh2
+Mar  1 18:02:09 web-app-01 sshd[1391]: pam_unix(sshd:session): session opened for user elastic_user_2 by (uid=0)
+Mar  1 18:02:09 web-app-01 systemd-logind[988]: New session 3 of user elastic_user_2.
+Mar  1 18:02:15 web-app-01 sshd[1391]: pam_unix(sshd:session): session closed for user elastic_user_2
+Mar  1 18:02:15 web-app-01 systemd-logind[988]: Removed session 3.
+Mar  1 19:17:01 web-app-01 CRON[1410]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 19:17:01 web-app-01 CRON[1410]: pam_unix(cron:session): session closed for user root
+Mar  1 20:11:47 web-app-01 sshd[1440]: Invalid user support from 192.0.2.77
+Mar  1 20:11:47 web-app-01 sshd[1440]: input_userauth_request: invalid user support [preauth]
+Mar  1 20:11:49 web-app-01 sshd[1440]: Failed password for invalid user support from 192.0.2.77 port 33012 ssh2
+Mar  1 20:11:51 web-app-01 sshd[1440]: Connection closed by 192.0.2.77 port 33012 [preauth]
+Mar  1 21:17:01 web-app-01 CRON[1460]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 21:17:01 web-app-01 CRON[1460]: pam_unix(cron:session): session closed for user root
+Mar  1 22:34:19 web-app-01 sshd[1500]: Accepted publickey for ubuntu from 203.0.113.10 port 56102 ssh2: RSA SHA256:FakeKeyAbCdEfGhIjKlMnOpQrStUvWxYz1234567890AB
+Mar  1 22:34:19 web-app-01 sshd[1500]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Mar  1 22:34:19 web-app-01 systemd-logind[988]: New session 4 of user ubuntu.
+Mar  1 22:36:02 web-app-01 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/sbin/service cron restart
+Mar  1 22:36:02 web-app-01 sudo: pam_unix(sudo:session): session opened for user root by ubuntu(uid=0)
+Mar  1 22:36:02 web-app-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  1 22:50:33 web-app-01 sshd[1500]: pam_unix(sshd:session): session closed for user ubuntu
+Mar  1 22:50:33 web-app-01 systemd-logind[988]: Removed session 4.
+Mar  1 23:17:01 web-app-01 CRON[1520]: pam_unix(cron:session): session opened for user root by (uid=0)
+Mar  1 23:17:01 web-app-01 CRON[1520]: pam_unix(cron:session): session closed for user root

@@ -1,0 +1,62 @@
+name: Linux Monitoring Tool CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install runtime dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes \
+            bc \
+            iproute2 \
+            iputils-ping \
+            procps \
+            shellcheck
+
+      - name: Check Bash syntax
+        run: |
+          bash -n monitor.sh
+          bash -n log_analyzer.sh
+
+      - name: Run ShellCheck
+        run: |
+          shellcheck --severity=error monitor.sh log_analyzer.sh
+
+      - name: Run log analyzer smoke test
+        run: |
+          mkdir -p reports logs backup
+          bash log_analyzer.sh
+          test -s reports/log_report.txt
+          grep -q "Security Summary" reports/log_report.txt
+
+      - name: Run monitoring smoke test
+        run: |
+          timeout 90 bash monitor.sh > monitor-output.txt
+          grep -q "CPU MONITORING" monitor-output.txt
+          grep -q "MEMORY MONITORING" monitor-output.txt
+          grep -q "DISK MONITORING" monitor-output.txt
+          grep -q "NETWORK MONITORING" monitor-output.txt
+          grep -q "Process Analysis" monitor-output.txt
+          test -s reports/log_report.txt
+          test -s logs/monitor.log || test -s logs/alerts.log
+
+      - name: Upload test output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-monitoring-ci-output
+          path: |
+            monitor-output.txt
+            reports/log_report.txt
+            logs/*.log
+          if-no-files-found: ignore
+
