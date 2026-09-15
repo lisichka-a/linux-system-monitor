@@ -14,7 +14,7 @@ CURRENT_USER=$(whoami)
 DATE=$(date '+%Y-%m-%d %H-%M-%S')
 HOST_NAME=$(hostname)
 UP_TIME=$(uptime -p)
-OS_VERSION=$((cat /etc/os-release) | grep '^PRETTY_NAME=' /etc/os-release | sed 's/^PRETTY_NAME="//; s/"$//')
+OS_VERSION=$(cat /etc/os-release | grep '^PRETTY_NAME=' /etc/os-release | sed 's/^PRETTY_NAME="//; s/"$//')
 #CPU Monitoring
 #CPU_USAGE=$(top -bn1 | grep "Cpu" | awk '{print 100-$8}')
 CPU_LINE=$(top -bn1 | grep "Cpu")
