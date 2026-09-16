@@ -104,7 +104,7 @@ Successful_SSH_Logins=$(grep "Accepted" "$SCRIPT_DIR/sample_logs/auth.log" |awk 
                 print $(i+1)
         }
 }' | wc -l)
-echo "Suceessful SSH Logins :$Successful_SSH_Logins"
+echo "Successful SSH Logins :$Successful_SSH_Logins"
 Successful_Login_IPs=$(grep "Accepted" "$SCRIPT_DIR/sample_logs/auth.log" |awk '{
     for (i=1; i<=NF; i++)
         if ($i=="from") {
@@ -114,7 +114,7 @@ Successful_Login_IPs=$(grep "Accepted" "$SCRIPT_DIR/sample_logs/auth.log" |awk '
                 print $(i+1)
         }
 }'  | sort | uniq -c | sort -n | awk '{print $2}')
-echo "Sucessful Login IPs :" 
+echo "Successful Login IPs :" 
 echo "$Successful_Login_IPs" 
 Most_Successful_Login_IP=$(grep "Accepted" "$SCRIPT_DIR/sample_logs/auth.log" |awk '{
     for (i=1; i<=NF; i++)
@@ -125,7 +125,7 @@ Most_Successful_Login_IP=$(grep "Accepted" "$SCRIPT_DIR/sample_logs/auth.log" |a
                 print $(i+1)
         }
 }'  | sort | uniq -c | sort -n | tail -n 1 | awk '{print $2}')
-echo "Most Sucessful Login IP :"
+echo "Most Successful Login IP :"
 echo "$Most_Successful_Login_IP"
 Most_Successful_Login_Count=$(grep "Accepted" "$SCRIPT_DIR/sample_logs/auth.log" |awk '{
     for (i=1; i<=NF; i++)
@@ -136,7 +136,7 @@ Most_Successful_Login_Count=$(grep "Accepted" "$SCRIPT_DIR/sample_logs/auth.log"
                 print $(i+1)
         }
 }'  | sort | uniq -c | sort -n | tail -n 1 | awk '{print $1}')
-echo "Most Sucessful Login Count :$Most_Successful_Login_Count"
+echo "Most Successful Login Count :$Most_Successful_Login_Count"
 #Failed → Successful login detection
 for IP in $Repeated_Failed_login_IPs
 do

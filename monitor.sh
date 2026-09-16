@@ -38,7 +38,7 @@ then
   echo "ALERT!!!:( CPU USAGE HAS EXCEEDED THE THRESHOLD LIMIT"
   echo "[$TIMESTAMP] ALERT!!: CPU usage $CPU_USAGE% exceeded threshold $CPU_THRESHOLD%" >> "$LOGS_DIR/alerts.log"
 else 
-  echo "EVRYTHING LOOKS GOOD HERE :) CPU USAGE IS IN THRESHOLD LIMIT"
+  echo "EVERYTHING LOOKS GOOD HERE :) CPU USAGE IS IN THRESHOLD LIMIT"
   echo "[$TIMESTAMP] CPU usage $CPU_USAGE% -OK" >> "$LOGS_DIR/monitor.log"
 fi
 #Memory Monitoring
@@ -54,7 +54,7 @@ then
 echo "ALERT!!!!!:( MEMORY USAGE HAS EXCEEDED THE THRESHOLD LIMIT "
 echo "[$TIMESTAMP] ALERT!!: Memory usage $MEMORY_USAGE% exceeded threshold $MEMORY_THRESHOLD%" >> "$LOGS_DIR/alerts.log"
 else
-   echo "EVRYTHING LOOKS GOOD HERE!!:) MEMORY USAGE IS IN THRESHOLD LIMIT"
+   echo "EVERYTHING LOOKS GOOD HERE!!:) MEMORY USAGE IS IN THRESHOLD LIMIT"
    echo "[$TIMESTAMP] Memory usage $MEMORY_USAGE% -OK" >> "$LOGS_DIR/monitor.log"
 fi 
 #Disk Monitoring
@@ -67,7 +67,7 @@ then
   echo "ALERT!!!:( DISK USAGE HAS EXCEEDED THE THRESHOLD LIMIT"
   echo "[$TIMESTAMP] ALERT!!: Disk usage $DISK_USAGE% exceeded threshold $DISK_THRESHOLD%" >> "$LOGS_DIR/alerts.log"
 else 
-  echo "EVRYTHING LOOKS GOOD HERE!!:) DISK USAGE IS IN LIMIT."
+  echo "EVERYTHING LOOKS GOOD HERE!!:) DISK USAGE IS IN LIMIT."
   echo "[$TIMESTAMP] Disk usage $DISK_USAGE% -OK" >> "$LOGS_DIR/monitor.log"
 fi
 # Network Monitoring
@@ -129,7 +129,7 @@ then
 echo "ALERT!!!:( HIGHEST CPU PROCESS USAGE HAS EXCEEDED THE THRESHOLD LIMIT"
 echo "[$TIMESTAMP] ALERT!!CPU Process Usage has exceeded $PROCESS_CPU_THRESHOLD" >> "$LOGS_DIR/alerts.log"
 else
-echo "EVRYTHING LOOKS GOOD HERE!!:) HIGHEST CPU PROCESS USAGE IS IN LIMIT"
+echo "EVERYTHING LOOKS GOOD HERE!!:) HIGHEST CPU PROCESS USAGE IS IN LIMIT"
 echo "[$TIMESTAMP] Highest CPU Process usage $Highest_CPU_Process% -OK" >> "$LOGS_DIR/monitor.log"
 fi
 #High-Memory Process Detection
@@ -139,7 +139,7 @@ then
 echo "ALERT!!!:( HIGHEST MEMORY PROCESS USAGE HAS EXCEEDED THE THRESHOLD LIMIT"
 echo "[$TIMESTAMP] ALERT!!Memory Process Usage has exceeded $PROCESS_MEMORY_THRESHOLD" >> $"LOGS_DIR/alerts.log"
 else
-echo "EVRYTHING LOOKS GOOD HERE!!:) HIGHEST MEMORY PROCESS USAGE IS IN LIMIT"
+echo "EVERYTHING LOOKS GOOD HERE!!:) HIGHEST MEMORY PROCESS USAGE IS IN LIMIT"
 echo "[$TIMESTAMP] Highest Memory Process usage $Highest_Memory_Process% -OK" >> "$LOGS_DIR/monitor.log"
 fi
 "$SCRIPT_DIR/log_analyzer.sh"
